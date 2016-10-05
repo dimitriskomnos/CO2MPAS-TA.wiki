@@ -86,15 +86,20 @@
 * has_energy_recuperation: Does the vehicle have energy recuperation technologies? _0=No | 1=Yes (default:1)_
 * has_torque_converter: Does the vehicle use torque converter? _(default:0 if gear_box_type=='manual', else 1)_
 * fuel_saving_at_strategy: Setting this value to _1_ will allow the correlation tool to use a higher gear at constant speed driving than in case of transient conditions. _0=No | 1=Yes (default:1)_
-* engine_has_variable_valve_actuation: Does the engine feature variable valve actuation?
-* has_thermal_management: Does the vehicle use technologies for managing engine temperature compared to a standard version?
+* engine_has_variable_valve_actuation: Does the engine feature variable valve actuation? _0=No | 1=Yes_
+* has_thermal_management: Does the vehicle use technologies for managing engine temperature compared to a standard version? _0=No | 1=Yes_
 * engine_has_direct_injection: _0 = PFI / 1 = DI_
-* has_lean_burn: Does the engine use lean burn?
-* engine_has_cylinder_deactivation: Does the engine feature a cylinder deactivation system?
-* has_exhausted_gas_recirculation: Does the vehicle have an external EGR system?
-* has_particle_filter: Does the vehicle have a particle filter?
-* has_selective_catalytic_reduction: Does the vehicle have a SCR system?
-* has_nox_storage_catalyst: Does the vehicle have a NOx storage catalyst? 
+* has_lean_burn: Does the engine use lean burn? _0=No | 1=Yes_
+* engine_has_cylinder_deactivation: Does the engine feature a cylinder deactivation system? _0=No | 1=Yes_
+* has_exhausted_gas_recirculation: Does the vehicle have an external EGR system? _0=No | 1=Yes_
+* has_particle_filter: Does the vehicle have a particle filter? _0=No | 1=Yes_
+* has_selective_catalytic_reduction: Does the vehicle have a SCR system? _0=No | 1=Yes_
+* has_nox_storage_catalyst: Does the vehicle have a NOx storage catalyst? _0=No | 1=Yes_
 
 ***
 *_Dyno - Vehicle configuration_*
+
+* n_dyno_axes WLTP-H: Number of rotating axis of the dyno, _Default:2_
+* n_dyno_axes WLTP-L: Number of rotating axis of the dyno, _Default:2_
+
+***
