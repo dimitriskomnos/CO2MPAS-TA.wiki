@@ -1,4 +1,4 @@
-**MT's** with **WLTP-L_only**
+_MT's with WLTP-L_only_
 -----
 commit: [321bfdd](https://github.com/vinci1it2000/co2mpas/commit/321bfdd1691b523eb44132eaf44198ea0f9e5016)
 
